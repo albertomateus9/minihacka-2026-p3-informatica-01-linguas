@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Línguas Interativas | MiniHacka P3 Informática</title>
+    <meta name="description" content="Um site para estudar línguas estrangeiras por frases do cotidiano, quizzes rápidos e jogos de fixação, com níveis de dificuldade e acompanhamento de progresso." />
+    <meta name="theme-color" content="#2457d6" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body style="--primary: #2457d6; --secondary: #2bb0a8; --accent: #f4b942;">
+    <header class="site-header">
+      <a class="brand" href="#inicio" aria-label="Línguas Interativas">
+        <span class="brand-mark">01</span>
+        <span>Línguas</span>
+      </a>
+      <nav aria-label="Navegação principal">
+        <a href="#recursos">Recursos</a>
+        <a href="#exemplos">Exemplos</a>
+        <a href="#previa">Prévia</a>
+        <a href="#equipe">Equipe</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio">
+        <div class="hero-copy">
+          <h1>Línguas Interativas</h1>
+          <p class="tagline">Aprenda idiomas com contexto, desafios e pontuação.</p>
+          <p>Um site para estudar línguas estrangeiras por frases do cotidiano, quizzes rápidos e jogos de fixação, com níveis de dificuldade e acompanhamento de progresso.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#previa">Começar desafio</a>
+            <a class="button button-secondary" href="#equipe">Conhecer equipe</a>
+          </div>
+          <ol class="step-list" aria-label="Fluxo principal">
+            <li>Escolher idioma</li><li>Responder quiz</li><li>Ganhar pontos</li>
+          </ol>
+        </div>
+        <div class="hero-media" aria-label="Visual do projeto">
+          <img src="assets/visual.svg" alt="Prévia visual do site Línguas Interativas" />
+        </div>
+      </section>
+
+      <section class="section" id="recursos">
+        <div class="section-heading">
+          <span>Projeto da equipe 01</span>
+          <h2>Exemplos para estudar idioma sem decorar listas soltas.</h2>
+        </div>
+        <div class="feature-grid">
+          
+        <article class="feature-card">
+          <span class="feature-index">01</span>
+          <h3>Frases com contexto</h3>
+          <p>Situações reais ajudam a entender uso, pronúncia e vocabulário sem decorar listas soltas.</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-index">02</span>
+          <h3>Quizzes e jogos</h3>
+          <p>Pequenos desafios reforçam as palavras e medem o avanço a cada rodada.</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-index">03</span>
+          <h3>Níveis e pontuação</h3>
+          <p>O usuário acompanha sua evolução e desbloqueia etapas mais difíceis.</p>
+        </article>
+        </div>
+      </section>
+
+      <section class="section examples-section" id="exemplos">
+        <div class="section-heading">
+          <span>Exemplos de uso</span>
+          <h2>Dados fictícios para mostrar como a ideia funcionaria.</h2>
+        </div>
+        <div class="examples-grid">
+          
+        <article class="example-card">
+          <h3>Tradução em contexto</h3>
+          <p>No cenário de aeroporto, o aluno traduz 'Where is the gate?' e recebe uma dica sobre embarque.</p>
+        </article>
+        <article class="example-card">
+          <h3>Quiz de situação</h3>
+          <p>A pergunta mostra uma cena de restaurante e pede a frase correta para fazer um pedido.</p>
+        </article>
+        <article class="example-card">
+          <h3>Jogo de memória</h3>
+          <p>Cartas combinam frase, tradução e áudio para fixar vocabulário de viagem.</p>
+        </article>
+        </div>
+      </section>
+
+      <section class="section preview-section" id="previa">
+        <div class="preview-copy">
+          <span>Prévia interativa</span>
+          <h2>Troque o cenário e veja um exemplo da proposta.</h2>
+          <p data-demo-summary>Contexto: o estudante está no aeroporto e precisa encontrar o portão de embarque.</p>
+          <div class="chip-row" aria-label="Opções da prévia">
+            
+          <button class="chip is-active" type="button" data-scenario-title="Where is the gate?" data-scenario-summary="Contexto: o estudante está no aeroporto e precisa encontrar o portão de embarque." data-scenario-meta="Nível básico - 10 pontos" data-scenario-detail="Resposta esperada: Onde fica o portão? A dica explica que &#39;gate&#39; muda de sentido quando aparece em aeroportos.">Viagem</button>
+          <button class="chip" type="button" data-scenario-title="Can I have the menu?" data-scenario-summary="Contexto: o estudante simula uma conversa curta para pedir o cardápio." data-scenario-meta="Nível intermediário - 18 pontos" data-scenario-detail="O quiz compara respostas educadas e mostra por que &#39;Can I have...&#39; funciona melhor que uma tradução literal.">Restaurante</button>
+          <button class="chip" type="button" data-scenario-title="Sequência de 6 acertos" data-scenario-summary="O painel registra acertos, erros e próxima missão de vocabulário." data-scenario-meta="Progresso semanal - 740 pontos" data-scenario-detail="A próxima rodada desbloqueia expressões de localização e um mini-jogo de memória.">Pontuação</button>
+          </div>
+          <article class="demo-panel" aria-live="polite">
+            <span data-demo-meta>Nível básico - 10 pontos</span>
+            <strong data-demo-title>Where is the gate?</strong>
+            <p data-demo-detail>Resposta esperada: Onde fica o portão? A dica explica que 'gate' muda de sentido quando aparece em aeroportos.</p>
+          </article>
+          <button class="button button-primary" type="button" data-demo-action>Começar desafio</button>
+          <p class="counter" data-counter>Interações nesta visita: 0</p>
+        </div>
+        <div class="metric-grid">
+          
+          <article class="metric-card">
+            <span>Frase do dia</span>
+            <strong>Where is the library?</strong>
+            <p>Traduza com o contexto de uma viagem.</p>
+          </article>
+          <article class="metric-card">
+            <span>Pontuação</span>
+            <strong>740 pts</strong>
+            <p>Sequência de 6 acertos.</p>
+          </article>
+          <article class="metric-card">
+            <span>Próximo jogo</span>
+            <strong>Memória</strong>
+            <p>Combine frase, áudio e significado.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section team-section" id="equipe">
+        <div class="section-heading">
+          <span>Integrantes</span>
+          <h2>Funções da equipe no desenvolvimento.</h2>
+        </div>
+        <div class="team-grid">
+          
+        <article class="member-card">
+          <span>Gerente de Ideias</span>
+          <strong>Enrick Cavalcante</strong>
+        </article>
+        <article class="member-card">
+          <span>Designer</span>
+          <strong>Gabriela Eduarda Costa</strong>
+        </article>
+        <article class="member-card">
+          <span>Construtor(a) HTML</span>
+          <strong>Ítalo Garcia</strong>
+        </article>
+        <article class="member-card">
+          <span>Estilista CSS</span>
+          <strong>Julia Oliveira</strong>
+        </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>MiniHacka 2026-1 - 3º período de Informática (Integrado).</p>
+      <a href="#inicio">Voltar ao topo</a>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
